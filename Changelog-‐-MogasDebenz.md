@@ -4,7 +4,7 @@ The general changelog format and logging expectations shared by every project in
 
 ## Where this project's changelog lives
 
-MogasDebenz's changelog is kept at **[`[CHANGELOG.md](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/blob/main/CHANGELOG.md)`](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/blob/main/CHANGELOG.md)** in the repository root, per the shared convention. That file is the authoritative written log for this project - this wiki page is not a substitute for it.
+MogasDebenz's changelog is kept in this page and periodically backup to **[`[CHANGELOG.md](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/blob/main/CHANGELOG.md)`](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/blob/main/CHANGELOG.md)** in the repository root, per the shared convention. That file is the authoritative written log for this project - this wiki page is not a substitute for it.
 
 ## Deviations from the shared format
 None currently. If this project ever deviates from the shared format, note the deviation and the reason here so it reads as intentional.
