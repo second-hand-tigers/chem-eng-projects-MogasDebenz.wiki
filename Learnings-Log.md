@@ -1,7 +1,7 @@
 # Learnings Log
 A running record of things learned while doing the MogasDebenz work — process friction, judgment calls, and "next time we should..." moments — captured as they happen rather than reconstructed from memory at closeout.
 
-See the [chem-eng-projects-MogasDebenz Wiki Home](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/wiki) for how entries here get escalated to central engineering mid-project, and how they're reviewed for promotion into the [chem-eng-projects](https://github.com/second-hand-tigers/chem-eng-projects/wiki) template at closeout.
+See the [chem-eng-projects Wiki Home/Learnings-Escalation](https://github.com/second-hand-tigers/chem-eng-projects/wiki/learnings-escalation) for how entries here get escalated to central engineering mid-project, and how they're reviewed for promotion into the [chem-eng-projects](https://github.com/second-hand-tigers/chem-eng-projects/wiki) template at closeout.
 
 ## Status values
 
