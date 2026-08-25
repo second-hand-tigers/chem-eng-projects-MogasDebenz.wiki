@@ -10,7 +10,10 @@ MogasDebenz's changelog is kept at **[`[CHANGELOG.md](https://github.com/second-
 None currently. If this project ever deviates from the shared format, note the deviation and the reason here so it reads as intentional.
 
 ## Entry Template
-MDBZ#### : Date, Author, Description Summary, related issue links
+
+MDBZ#### : Date, Author
+- Description Summary, related issue links
+
 ------------------------
 MDBZ0006: 2026/08/26, J.Smith, 
 - Configure component slates and thermo options for separations and distillation section [link to issue-TBD]()
