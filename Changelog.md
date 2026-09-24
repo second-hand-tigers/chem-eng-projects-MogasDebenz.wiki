@@ -1,6 +1,6 @@
 _[Learning Hub](https://second-hand-tigers.github.io/) › [Process Engineering](https://second-hand-tigers.github.io/chem-eng-projects/) › [Motor Gasoline Benzene Removal](https://second-hand-tigers.github.io/chem-eng-projects-MogasDebenz/) › [Wiki Home](./Home)_
 
-# Changelog — MogasDebenz
+# Changelog
 
 The general changelog format and logging expectations shared by every project in this hub will be documented once, centrally, on the chem-eng-projects wiki's **Flowsheet Version Changelog Format** page *(coming soon)*. This page covers only what's specific to MogasDebenz.
 
