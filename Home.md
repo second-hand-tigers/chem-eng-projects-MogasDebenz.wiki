@@ -19,7 +19,7 @@ Reference material and job aids for the MogasDebenz project: the material you'll
 
 | Page | Description |
 |---|---|
-| **Flowsheet Model Changelog** *(coming soon)* | Version history of the flowsheet model, using the shared `V####` convention |
+| [**Flowsheet Model Changelog**](https://github.com/second-hand-tigers/chem-eng-projects-MogasDebenz/wiki/Changelog) | Version history of the flowsheet model, using the shared `V####` convention |
 
 ## Shared Conventions
 
