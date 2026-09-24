@@ -13,7 +13,7 @@ Reference material and job aids for the MogasDebenz project: the material you'll
 
 | Page | Description |
 |---|---|
-| *(none yet)* | How-to guides and checklists specific to this project will be listed here as they're created |
+| [Learnings Log](./Learnings-Log) | Running record of process friction, judgment calls, and "next time" lessons, captured as they happen |
 
 ## Model Version Changelog
 
